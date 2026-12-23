@@ -3,9 +3,9 @@
 **4th-year engineering student in Data Science & AI** at École Polytechnique de Sousse (Tunisia), graduating in 2028.
 I build data products end to end: SQL and backend, dashboards, and the Docker/CI setup to ship them.
 
-🔎 **Looking for a summer internship (July–August 2027) in data / AI — open to France.**
+🔎 **Looking for a summer internship (July–August 2027) in data / AI.**
 
-📫 [LinkedIn](https://www.linkedin.com/in/ghammam-med-karim/) · karimghammam9@gmail.com
+🌐 [Portfolio](https://karimgh2023.github.io) · 📫 [LinkedIn](https://www.linkedin.com/in/ghammam-med-karim/) · karimghammam9@gmail.com
 
 ---
 
